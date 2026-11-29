@@ -1,0 +1,6 @@
+/* ============================================================
+   INDEX.CSS — Barrel: importa todo el CSS del proyecto
+   ============================================================ */
+@import url('./_variables.css');
+@import url('./_base.css');
+@import url('./_components.css');
